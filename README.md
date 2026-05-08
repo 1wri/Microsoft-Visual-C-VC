@@ -50,7 +50,6 @@
 
 ![img.png](img.png)
 
-![1.jpg](imgs%2F1.jpg)
 
 ![2.jpg](imgs%2F2.jpg)
 
